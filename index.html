@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CampusCrew – Student Services for Growing UMKM</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="logo" href="#home">Campus<span>Crew</span></a>
+<button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false">☰</button>
+<nav id="nav" aria-label="Main">
+<a href="#home">Home</a><a href="#how">How It Works</a><a href="#services">Services</a><a href="#umkm">For UMKM</a><a href="#students">For Students</a><a href="#contact">Contact</a>
+<div class="acct">
+<span id="who" hidden></span>
+<button class="btn out sm" data-auth="in" data-guest>Sign In</button>
+<button class="btn out sm" data-auth="up" data-guest>Join</button>
+<button class="btn out sm" id="out" hidden>Sign Out</button>
+<button class="btn out sm" id="theme" aria-label="Toggle dark mode">◐</button>
+<a class="btn hi sm" href="#contact">Find Student Talent</a>
+</div></nav></div></header>
+
+<div id="dash" hidden><div class="wrap" id="dashbody"></div></div>
+
+<main id="home">
+<section class="hero"><div class="wrap grid2">
+<div><span class="badge">STUDENT-POWERED MARKETPLACE</span>
+<h1>Good Work, Great Talent. Powered by Students.</h1>
+<p>Need an extra hand for your business? CampusCrew connects UMKM with capable university students who can help with digital tasks, creative work, and everyday business support.</p>
+<div class="ctas"><a class="btn hi" href="#services">Find Student Talent</a><button class="btn out" data-auth="up" data-role="student">Join as a Student</button></div></div>
+<div class="visual" aria-hidden="true">
+<div class="chip"><em>☕</em><div>Café menu posters<small>Design · sample task</small></div></div>
+<div class="chip"><em>🎓</em><div>Student designer<small>Ready to help · sample profile</small></div></div>
+<div class="chip"><em>📦</em><div>30 product listings<small>Admin · sample task</small></div></div></div>
+</div></section>
+
+<section class="alt" id="about"><div class="wrap">
+<h2>Small Business Needs. Student Energy.</h2>
+<p>CampusCrew bridges the gap between UMKM that need flexible support and students who want to turn their skills into real-world experience. We make it simpler to discover services, connect with student talent, and get work moving.</p>
+<div class="cards">
+<div class="card"><div class="ic">💰</div><h3>Accessible Support</h3><p>Clearly scoped tasks at rates small businesses can afford.</p></div>
+<div class="card"><div class="ic">🕒</div><h3>Flexible Talent</h3><p>Get help when you need it, without hiring full-time staff.</p></div>
+<div class="card"><div class="ic">🚀</div><h3>Real Experience</h3><p>Students earn income and build a portfolio with real projects.</p></div></div>
+</div></section>
+
+<section id="how"><div class="wrap">
+<h2>How It Works</h2>
+<div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-tab="umkm">For UMKM</button><button role="tab" aria-selected="false" data-tab="student">For Students</button></div>
+<div class="cards" id="steps"></div>
+</div></section>
+
+<section class="alt" id="services"><div class="wrap">
+<h2>What Can Our Student Crew Help With?</h2>
+<p>Select a service to see examples and request help.</p>
+<div class="cards" id="svc"></div>
+</div></section>
+
+<section id="umkm"><div class="wrap grid2">
+<div><h2>Get the Help Your Business Needs.</h2><p>Find student talent for specific tasks without adding a full-time role.</p>
+<ul class="ticks"><li>Post a task with a clear scope and deadline</li><li>Review students who respond</li><li>Pay only for the help you need</li></ul>
+<button class="btn" data-act="post">Post a Project</button></div>
+<div class="panel"><span class="tag s">SAMPLE TASK</span><h3>Weekly menu posts for a café</h3><p class="help">Sample Café · Social Media · 5 posts · 3–5 days</p><p>Example of how a request appears to students.</p></div>
+</div></section>
+
+<section class="alt" id="students"><div class="wrap grid2">
+<div><h2>Turn Your Skills Into Experience.</h2><p>Offer services, work with real businesses, earn project income, and build a portfolio while you study.</p>
+<ul class="ticks"><li>List the skills you want to offer</li><li>Apply to tasks that match you</li><li>Deliver work and grow your portfolio</li></ul>
+<button class="btn" data-auth="up" data-role="student">Create Student Profile</button></div>
+<div class="panel"><span class="tag s">SAMPLE PROFILE</span><h3>Sample Student A</h3><p class="help">Sample University · Graphic design, short video editing</p><p>Example of a service profile. Not a real person.</p></div>
+</div></section>
+
+<section id="opps"><div class="wrap">
+<h2>Featured Opportunities</h2><p>These are sample listings for demonstration, not active vacancies.</p>
+<div class="filters" id="filters" role="group" aria-label="Filter by category"></div>
+<div class="cards" id="opplist"></div><div class="empty" id="oppempty" hidden>No sample tasks in this category yet. Try another filter.</div>
+</div></section>
+
+<section class="alt" id="aim"><div class="wrap">
+<h2>What We Aim to Deliver</h2><p>Sample content. We will add verified feedback only with permission.</p>
+<div class="cards">
+<div class="card"><h3>Clear task expectations</h3><p>Scope, deliverables, and timeline agreed before work starts.</p></div>
+<div class="card"><h3>Flexible collaboration</h3><p>Project-based help that fits your schedule and budget.</p></div>
+<div class="card"><h3>Opportunities to grow</h3><p>Hands-on experience for students, extra capacity for UMKM.</p></div></div>
+</div></section>
+
+<section id="contact"><div class="wrap" style="max-width:720px">
+<h2>Tell Us What You Need.</h2>
+<p>Share a few details about your business task. Our demo form will show a confirmation once the required fields are complete. Nothing is sent or saved.</p>
+<form id="req" novalidate class="panel">
+<div class="row"><div><label for="r1">Your Name</label><input id="r1" data-v="req" placeholder="e.g. Rani"><span class="err"></span></div>
+<div><label for="r2">Business Name</label><input id="r2" data-v="req" placeholder="e.g. Kopi Pagi"><span class="err"></span></div></div>
+<div><label for="r3">Email Address</label><input id="r3" type="email" data-v="email" placeholder="you@example.com"><span class="err"></span></div>
+<div class="row"><div><label for="r4">Service Needed</label><select id="r4" data-v="req"><option value="">Select a service</option></select><span class="err"></span></div>
+<div><label for="r5">Preferred Deadline</label><input id="r5" data-v="req" placeholder="e.g. Within 1 week"><span class="err"></span></div></div>
+<div><label for="r6">Project Description</label><textarea id="r6" rows="4" data-v="req" placeholder="We need 8 promotional posts for our new menu."></textarea><span class="err"></span></div>
+<div><label for="r7">Budget Range (optional)</label><input id="r7" placeholder="e.g. Rp 300.000 – 500.000"></div>
+<button class="btn hi" type="submit">Send Demo Request</button></form>
+</div></section>
+</main>
+
+<footer><div class="wrap"><p><strong>CampusCrew</strong> — Connecting student skills with local business needs.</p>
+<p><a href="#how">How It Works</a><a href="#services">Services</a><a href="#umkm">For UMKM</a><a href="#students">For Students</a><a href="#home">Back to top ↑</a></p>
+<p>Social links: coming soon · Copyright © 2026 CampusCrew. Prototype for class demonstration.</p></div></footer>
+
+<dialog id="m"><div id="mb"></div></dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
